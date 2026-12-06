@@ -67,7 +67,7 @@ Orphan check: 0 facts without a matching practitioner.
 ## Repo layout
 
 ```
-notebooks/        Fabric notebooks exported as .ipynb or .py
+notebooks/        Fabric notebooks exported as .py (nb_00 to nb_03)
 semantic-model/   TMDL relationship script
 pipeline/         Pipeline design notes
 docs/             Build log, lessons learned, progress tracker, screenshots

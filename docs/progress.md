@@ -14,5 +14,5 @@
 | Pipeline schedule | To do | Daily schedule not switched on yet |
 | DAX measures | To do | e.g. Open Investigations, Avg Investigation Days, % with Investigation |
 | Report page 2 | To do | Investigations outcomes, registrations by state |
-| DQ rule for future dates | To do | Flag rows dated after today (e.g. 2030-01) |
+| Silver standardisation | To do | Map State names to codes, title-case statuses, flag blank Profession and future dates (planted P_BAD_00x, N_BAD_FUTURE) |
 | Fabric Git integration | To do | Connect the workspace to this repo for automatic item sync |
