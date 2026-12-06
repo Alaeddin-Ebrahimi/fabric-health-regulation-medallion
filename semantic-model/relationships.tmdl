@@ -1,0 +1,25 @@
+createOrReplace
+
+	relationship rel_notifications_practitioner
+		fromColumn: gold_fact_notifications.PractitionerID
+		toColumn: gold_dim_practitioner.PractitionerID
+
+	relationship rel_investigations_practitioner
+		fromColumn: gold_fact_investigations.PractitionerID
+		toColumn: gold_dim_practitioner.PractitionerID
+
+	relationship rel_registrations_practitioner
+		fromColumn: gold_fact_registrations.PractitionerID
+		toColumn: gold_dim_practitioner.PractitionerID
+
+	relationship rel_notifications_date
+		fromColumn: gold_fact_notifications.DateKey
+		toColumn: gold_dim_date.DateKey
+
+	relationship rel_investigations_date
+		fromColumn: gold_fact_investigations.DateKey
+		toColumn: gold_dim_date.DateKey
+
+	relationship rel_registrations_date
+		fromColumn: gold_fact_registrations.DateKey
+		toColumn: gold_dim_date.DateKey
