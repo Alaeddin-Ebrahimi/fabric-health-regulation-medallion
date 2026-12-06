@@ -1,0 +1,12 @@
+// sm_health_regulation measures, added through DAX query view ("Update model with changes").
+// Values on 2026-12-06 after the cleaned rebuild: 33,235 notifications, 1,638 critical,
+// 20,000 investigations, 7,164 open, 188.89 avg days, 60% investigated, 7,574 active registrations.
+DEFINE
+MEASURE gold_fact_notifications[Total Notifications] = COUNTROWS(gold_fact_notifications)
+MEASURE gold_fact_notifications[Critical Notifications] = CALCULATE([Total Notifications], gold_fact_notifications[Severity] = "Critical")
+MEASURE gold_fact_investigations[Total Investigations] = COUNTROWS(gold_fact_investigations)
+MEASURE gold_fact_investigations[Open Investigations] = CALCULATE([Total Investigations], gold_fact_investigations[IsOpen] = 1)
+MEASURE gold_fact_investigations[Avg Investigation Days] = AVERAGE(gold_fact_investigations[DurationDays])
+MEASURE gold_fact_investigations[% Notifications Investigated] = DIVIDE([Total Investigations], [Total Notifications])
+MEASURE gold_fact_registrations[Active Registrations] = CALCULATE(COUNTROWS(gold_fact_registrations), gold_fact_registrations[Status] = "Active")
+EVALUATE ROW("Notifications", [Total Notifications], "Critical", [Critical Notifications], "Investigations", [Total Investigations], "Open", [Open Investigations], "AvgDays", [Avg Investigation Days], "PctInvestigated", [% Notifications Investigated], "ActiveRegs", [Active Registrations])

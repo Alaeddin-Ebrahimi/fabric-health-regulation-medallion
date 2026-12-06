@@ -12,7 +12,7 @@
 | Report | Done | Trend sorted by YearMonth, profession bar chart |
 | Pipeline | Done | nb_01 → nb_02 → nb_03 → nb_04 with retries (2 × 60 s) |
 | Pipeline schedule | Done | Daily at 6:00 AM Sydney time |
-| DAX measures | To do | e.g. Open Investigations, Avg Investigation Days, % with Investigation |
+| DAX measures | Done | 7 measures in [semantic-model/measures.dax](../semantic-model/measures.dax) |
 | Report page 2 | To do | Investigations outcomes, registrations by state |
 | Silver standardisation | Done | nb_02 cell 3: State names to codes, title-case statuses, blank Profession to Unknown (3 rows fixed), future-dated notification quarantined to silver_quarantine. Logged in silver_dq_fixes |
 | Fabric Git integration | To do | Connect the workspace to this repo for automatic item sync |
